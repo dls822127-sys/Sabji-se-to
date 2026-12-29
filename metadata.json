@@ -1,0 +1,6 @@
+{
+  "name": "SabziSetu",
+  "description": "Direct farmer-to-home fresh vegetable marketplace in Hindi and English with market price control, double confirmation, GPS delivery addresses, and pay-after-delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
